@@ -2,6 +2,8 @@
 
 **A circuit breaker for ad budgets.** AI bidders trust the numbers they are given. SpendBreaker checks the numbers first, then decides whether the budget may change.
 
+**[▶ Try it live](https://spendbreaker.streamlit.app/)** · [![CI](https://github.com/ArunVijayNura/spendbreaker/actions/workflows/ci.yml/badge.svg)](https://github.com/ArunVijayNura/spendbreaker/actions/workflows/ci.yml)
+
 ![Budget during a tracking failure, three ways](docs/img/drill.png)
 
 > Conversions start counting twice on day 14. The AI bidder sees a campaign that suddenly looks twice as good and raises its budget about tenfold. SpendBreaker notices that the platform's numbers no longer match real orders and holds the budget.
